@@ -6,4 +6,4 @@ Welcome to the zabbix-agent wiki!
 
 This cookbook installs and configures the zabbix-agent with sane defaults and very minimal dependencies.
 
-I use this cookbook mostly to test out cookbook development techniques such as lint/unit/integration testing.  Trying to be overly complete, and include multiple install types and any other options that may be good to have in a cookbook.
+I use this cookbook mostly to test out cookbook development techniques such as lint/unit/integration testing.  travis-ci integration.  Attempting to be overly feature complete, and include multiple install types and configurations that may never be used.  I also try to make sure that it should "just work" out of the box with minimal assumptions.
