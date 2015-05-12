@@ -13,5 +13,5 @@ As you can see the dependancy tree has changed significantly:
 New zabbix-agent cookbook:
 https://raw.githubusercontent.com/TD-4242/zabbix-agent/master/graph.png
 
-old zabbix cookbook:
+Old zabbix cookbook:
 https://raw.githubusercontent.com/TD-4242/zabbix-agent/master/zabbix.png
